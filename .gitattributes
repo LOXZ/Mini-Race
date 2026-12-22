@@ -1,0 +1,2 @@
+# Batch-Dateien unveraendert lassen (Windows-Zeilenenden CRLF)
+*.bat -text
